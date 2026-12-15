@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when referring to these research materials."
+type: software
+title: "CRA-OD — Finite-Sample Power Limits and Distribution-Free Experimental Design for Weak Fault Isolation"
+authors:
+  - family-names: Sun
+    given-names: Yiming
+    affiliation: School of Intelligent Science and Engineering, Liaoning Technical University
+  - family-names: Wang
+    given-names: Chunyan
+    affiliation: School of Intelligent Science and Engineering, Liaoning Technical University
